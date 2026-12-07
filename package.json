@@ -1,0 +1,14 @@
+{
+  "name": "mallpulse-ai",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "npm start",
+    "test": "node --test tests/*.test.js",
+    "photos": "node scripts/download-place-photos.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
